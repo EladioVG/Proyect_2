@@ -1,9 +1,23 @@
-# Proyect_2
-Proyecto 2 — Integración ETL a Plataforma Web Analítica
+Descripción del Proyecto_2
 
-Este proyecto representa la evolución del Proyecto_1 (ETL y procesamiento de datos), donde los resultados obtenidos durante la fase de extracción, limpieza y transformación serán integrados en una arquitectura basada en SQL y Python.
+Proyecto técnico enfocado en la implementación de una capa de visualización web basada en los resultados obtenidos durante las etapas de limpieza, transformación y análisis de datos realizadas previamente en un proceso ETL.
 
-La solución implementará una capa de almacenamiento y consulta de datos mediante SQL, permitiendo gestionar información estructurada para su posterior consumo en una aplicación web desarrollada con Streamlit.
+La solución utiliza SQL como motor principal para el almacenamiento, estructuración y consulta de datos procesados, mientras que Python actúa como capa de integración para el manejo de consultas, procesamiento y preparación de información orientada a visualización.
 
-El sistema estará orientado a la visualización interactiva de métricas, gráficos y análisis derivados del proceso ETL, con el objetivo de trasladar un entorno de notebook técnico hacia una aplicación web enfocada en exploración y presentación de datos.
+La aplicación será desarrollada utilizando la librería Streamlit, permitiendo desplegar métricas, gráficos y análisis interactivos mediante una interfaz web accesible y dinámica.
+
+El objetivo del proyecto es transformar un entorno de análisis construido originalmente en notebook hacia una solución más cercana a un flujo de trabajo de Business Intelligence y Data Analytics, donde los datos puedan ser consultados, explorados y visualizados en tiempo real desde una aplicación web.
+
+Tecnologías utilizadas
+Python
+SQL / PostgreSQL
+Streamlit
+Pandas
+Librerías de visualización de datos
+Funcionalidades principales
+Consulta y extracción de datos mediante SQL.
+Procesamiento y transformación de información con Python.
+Visualización interactiva de métricas y gráficos.
+Exploración dinámica de datos desde interfaz web.
+Integración de resultados derivados del proceso ETL.
 
